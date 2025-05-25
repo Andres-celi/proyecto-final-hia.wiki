@@ -303,13 +303,13 @@ El procedimiento en esta fase incluye:
 
 El siguiente gráfico nos indica que la percepción salarial, donde se observa que el salario promedio no tiene una diferencia significativa entre hombres y mujeres.
 
-    ![salario vs genero](imagenes/salariovsgenero.png)
+![salario vs genero](imagenes/salariovsgenero.png)
 
 ### Gráfico de barras: Salario promedio por cargo
 
 El siguiente gráfico nos indica que en promedio el salario por cargo es mayor para los cargos con ID: 28.
 
-    ![salario vs cargo](imagenes/salariovscargo.png)
+![salario vs cargo](imagenes/salariovscargo.png)
 
 ## Bokeh
 
@@ -317,13 +317,13 @@ El siguiente gráfico nos indica que en promedio el salario por cargo es mayor p
 
 El siguiente gráfico nos muestra la relación entre el salario promedio contra la cantidad de ausencias. Si hay fluctuaciones en el salario conforme incrementa la cantidad de faltas, pero no es un impacto mayor.
 
-    ![salario vs ausencias](imagenes/salariovsausencias.png)
+![salario vs ausencias](imagenes/salariovsausencias.png)
 
 ### Gráfico de barras: Ganancia salarial por desempeño
 
 El siguiente gráfico nos muestra el salario promedio según el identificador de rendimiento.
 
-    ![salario vs desempeño](imagenes/salariovsdesempeno.png)
+![salario vs desempeño](imagenes/salariovsdesempeno.png)
 
 ## Plotly
 
@@ -331,13 +331,13 @@ El siguiente gráfico nos muestra el salario promedio según el identificador de
 
 El siguiente gráfico nos muestra que hay un equilibrio entre hombre y mujeres contratados en la empresa.
 
-    ![distribucion de genero](imagenes/genero.png)
+![distribucion de genero](imagenes/genero.png)
 
 ### Gráfico circular: Distribución de empleados por universidad
 
 El siguiente gráfico nos muestra la distribución por universidad, donde nos indica el porcentaje de empleados provenientes de una universidad.
 
-    ![distribucion de universidad](imagenes/universidad.png)
+![distribucion de universidad](imagenes/universidad.png)
 
 # Conclusiones
 
