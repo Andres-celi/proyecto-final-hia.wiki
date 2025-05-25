@@ -27,15 +27,13 @@ La aplicación permite importar información de distintos orígenes, transformar
 
 # Marco Teorico
 
-Marco teórico
-
 Para mantener un mejor control de las librerías y plataformas que se incluyen en un proyecto es común utilizar un ambiente virtual. En Python, esto es posible mediante el módulo venv, y fue justamente lo que se utilizó para instalar todas las librerías detalladas a continuación.
 
-JupyterLab
+##JupyterLab
 
 Es una plataforma de desarrollo basada en la web que permite trabajar con Jupyter Notebooks. JupyterLab también es compatible con más de 40 lenguajes de programación, archivos de datos y terminales de sistema. Es particularmente utilizado en análisis de datos, computación científica y enseñanza.
 
-## Características:
+###Características:
 
 Soporte a más de 40 lenguajes de programación.
 
@@ -47,11 +45,11 @@ Ideal para pruebas, prototipado rápido y documentación de código.
 
 (Project Jupyter, s.f.)
 
-Pandas
+##Pandas
 
 Es una librería de código abierto pensada para facilitar el análisis y manipulación de estructuras de datos en Python. Su principal estructura es el DataFrame, que permite organizar los datos en formato tabular y operar sobre ellos. Pandas puede leer datos desde múltiples fuentes como archivos CSV, Excel, HTML, JSON, bases de datos, entre otros.
 
-## Ventajas:
+### Ventajas:
 
 Soporte para múltiples formatos de datos (CSV, Excel, JSON, HTML, SQL, etc.).
 
@@ -59,7 +57,7 @@ Sintaxis clara y concisa.
 
 Integración con otras librerías como NumPy, Matplotlib y Scikit-learn.
 
-## Limitaciones:
+### Limitaciones:
 
 Puede consumir mucha memoria con datasets grandes.
 
