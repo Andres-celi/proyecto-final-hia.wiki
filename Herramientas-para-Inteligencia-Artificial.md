@@ -12,16 +12,13 @@ Este proyecto documenta el desarrollo de una aplicación en Python para la visua
 
 # Introducción
 
-
 En el presente informe se documenta el desarrollo de una aplicación para visualización y análisis de datos provenientes de diferentes fuentes de datos, específicamente bases de datos SQL y archivos CSV. El objetivo principal del proyecto es explorar herramientas para la manipulación y visualización de datos utilizando el lenguaje de programación Python.
 
 El entorno de desarrollo fue en ambiente virtual en local con la plataforma JupyterLab para un mejor control de los recursos y configuraciones del ambiente de trabajo. Las principales librerías utilizadas fueron:
 
-Pandas, Numpy: para la carga y procesamiento de los datos.
-
-Matplotlib, Plotly, Bokeh: para la generación de graficas.
-
-SQLite3: para gestionar la base de datos.
+* Pandas, Numpy: para la carga y procesamiento de los datos.
+* Matplotlib, Plotly, Bokeh: para la generación de graficas.
+* SQLite3: para gestionar la base de datos.
 
 La aplicación permite importar información de distintos orígenes, transformarla con operaciones básicas y presentar los resultados por medio de graficas para su fácil visualización e interpretación.
 
@@ -35,13 +32,10 @@ Es una plataforma de desarrollo basada en la web que permite trabajar con Jupyte
 
 ### Características:
 
-Soporte a más de 40 lenguajes de programación.
-
-Visualización y edición de múltiples notebooks a la vez.
-
-Integrable con otras herramientas como Git.
-
-Ideal para pruebas, prototipado rápido y documentación de código.
+* Soporte a más de 40 lenguajes de programación.
+* Visualización y edición de múltiples notebooks a la vez.
+* Integrable con otras herramientas como Git.
+* Ideal para pruebas, prototipado rápido y documentación de código.
 
 (Project Jupyter, s.f.)
 
@@ -51,19 +45,15 @@ Es una librería de código abierto pensada para facilitar el análisis y manipu
 
 ### Ventajas:
 
-Soporte para múltiples formatos de datos (CSV, Excel, JSON, HTML, SQL, etc.).
-
-Sintaxis clara y concisa.
-
-Integración con otras librerías como NumPy, Matplotlib y Scikit-learn.
+* Soporte para múltiples formatos de datos (CSV, Excel, JSON, HTML, SQL, etc.).
+* Sintaxis clara y concisa.
+* Integración con otras librerías como NumPy, Matplotlib y Scikit-learn.
 
 ### Limitaciones:
 
-Puede consumir mucha memoria con datasets grandes.
-
-No está diseñado para flujos de datos en tiempo real.
-
-Su amplia funcionalidad puede representar una curva de aprendizaje considerable.
+* Puede consumir mucha memoria con datasets grandes.
+* No está diseñado para flujos de datos en tiempo real.
+* Su amplia funcionalidad puede representar una curva de aprendizaje considerable.
 
 (The Pandas Development Team, 2024)
 
@@ -73,17 +63,14 @@ NumPy es una librería para operaciones numéricas en Python, especialmente en e
 
 ### Ventajas:
 
-Gran velocidad de procesamiento gracias a su implementación en C.
-
-Eficiencia en el uso de memoria al trabajar con arreglos homogéneos.
-
-Amplio conjunto de funciones matemáticas.
+* Gran velocidad de procesamiento gracias a su implementación en C.
+* Eficiencia en el uso de memoria al trabajar con arreglos homogéneos.
+* Amplio conjunto de funciones matemáticas.
 
 ### Limitaciones:
 
-Curva de aprendizaje más elevada que otras librerías básicas.
-
-No cuenta con soporte nativo para procesamiento con GPU.
+* Curva de aprendizaje más elevada que otras librerías básicas.
+* No cuenta con soporte nativo para procesamiento con GPU.
 
 (NumPy Developers, 2025)
 
@@ -93,19 +80,15 @@ Matplotlib es una de las librerías más populares para la generación de gráfi
 
 ### Ventajas:
 
-Amplia flexibilidad y personalización de gráficos.
-
-Amplia comunidad y documentación.
-
-Compatible con la mayoría de las librerías del ecosistema Python.
+* Amplia flexibilidad y personalización de gráficos.
+* Amplia comunidad y documentación.
+* Compatible con la mayoría de las librerías del ecosistema Python.
 
 ### Limitaciones:
 
-Puede presentar una curva de aprendizaje empinada para usuarios nuevos.
-
-Estilo gráfico limitado y menos estético para fines comerciales.
-
-Menor rendimiento frente a herramientas más modernas.
+* Puede presentar una curva de aprendizaje empinada para usuarios nuevos.
+* Estilo gráfico limitado y menos estético para fines comerciales.
+* Menor rendimiento frente a herramientas más modernas.
 
 (Niklas, 2024)
 
@@ -115,19 +98,15 @@ Bokeh es una librería especializada en la creación de visualizaciones interact
 
 ### Ventajas:
 
-**Gráficos interactivos que pueden desplegarse en navegadores.**
-
-Alta personalización.
-
-Generación de dashboards en tiempo real con bokeh-server.
+* Gráficos interactivos que pueden desplegarse en navegadores.
+* Alta personalización.
+* Generación de dashboards en tiempo real con bokeh-server.
 
 ### Limitaciones:
 
-Curva de aprendizaje pronunciada, especialmente con su API de bajo nivel.
-
-Menor comunidad y soporte en comparación con librerías como Plotly.
-
-Algunas funcionalidades interactivas pueden ser limitadas.
+* Curva de aprendizaje pronunciada, especialmente con su API de bajo nivel.
+* Menor comunidad y soporte en comparación con librerías como Plotly.
+* Algunas funcionalidades interactivas pueden ser limitadas.
 
 (Ray,2019)
 
@@ -137,19 +116,15 @@ Es una librería de código abierto pensada en la generación de gráficas esté
 
 ### Ventajas:
 
-**Gráficos interactivos con poco código.**
-
-Integración rápida con HTML.
-
-Compatible con Jupyter Notebooks.
+* Gráficos interactivos con poco código.
+* Integración rápida con HTML.
+* Compatible con Jupyter Notebooks.
 
 ### Limitaciones:
 
-Consume más recursos que otras librerías.
-
-Dominar por completo las funcionalidades más avanzadas requiere de tiempo.
-
-Algunas funcionalidades empresariales no son gratis.
+* Consume más recursos que otras librerías.
+* Dominar por completo las funcionalidades más avanzadas requiere de tiempo.
+* Algunas funcionalidades empresariales no son gratis.
 
 (Mwiti, 2025)
 
@@ -159,17 +134,14 @@ Es un motor de bases de datos ligero, es de código abierto y no requiere de un 
 
 ### Ventajas:
 
-No requiere servidores ni configuraciones externas.
-
-Rápida y eficiente.
-
-Ideal para prototipado rápido, pero respetando el estándar SQL para escalar posteriormente.
+* No requiere servidores ni configuraciones externas.
+* Rápida y eficiente.
+* Ideal para prototipado rápido, pero respetando el estándar SQL para escalar posteriormente.
 
 ### Limitaciones:
 
-No es recomendable para proyectos con alta concurrencia o elevados volúmenes de datos.
-
-Carece de funcionalidades avanzadas.
+* No es recomendable para proyectos con alta concurrencia o elevados volúmenes de datos.
+* Carece de funcionalidades avanzadas.
 
 (hipp,2022)
 
@@ -177,209 +149,197 @@ Carece de funcionalidades avanzadas.
 
 Para el desarrollo del proyecto se utilizó como base un dataset público proporcionado por la comunidad de Kaggle, donde contiene información ficticia de recursos humanos de una empresa. El dataset original posee 311 registros únicos con 36 atributos donde los campos relevantes para el análisis inicial fueron los siguientes:
 
-EmpID: Identificador único del empleado.
-
-PerfScoreID: ID de rendimiento del empleado.
-
-Salary: Remuneración económica que recibe el empleado.
-
-PositionID: ID de puesto de trabajo del empleado.
-
-Sex: Género del empleado (M: Masculino, F: Femenino).
-
-Absences: Total de ausencias que ha tenido el empleado.
+* EmpID: Identificador único del empleado.
+* PerfScoreID: ID de rendimiento del empleado.
+* Salary: Remuneración económica que recibe el empleado.
+* PositionID: ID de puesto de trabajo del empleado.
+* Sex: Género del empleado (M: Masculino, F: Femenino).
+* Absences: Total de ausencias que ha tenido el empleado.
 
 # Procedimiento
 
 El desarrollo del proyecto se basa en tres fases:
 
 * Fase 1: Configuración de entorno.
-
 * Fase 2: Preparación de datos
-
 * Fase 3: Creación de notebook.
 
-### Fase1: Configuración de entorno.
+### Configuración de entorno.
 
 Antes de comenzar con el desarrollo del proyecto es recomendable trabajar en un entorno limpio, donde no haya conflictos de librerías. El procedimiento realizado en esta fase incluye:
 
 1. Creación de estructura del proyecto.
 
- El proyecto se encuentra estructurado de la siguiente manera:
+    El proyecto se encuentra estructurado de la siguiente manera:
 
-![Estructura proyecto](imagenes/columnas-data.png)
+    ![Estructura proyecto](imagenes/estructura%20proyecto.png)
 
 2. Creación de entorno virtual.
 
-En la consola de la terminal ejecutamos los siguientes comandos para la creación y activación del entorno virtual:
+    En la consola de la terminal ejecutamos los siguientes comandos para la creación y activación del entorno virtual:
 
-python3.12  -m venv project_hia  # Creación de entorno project_hia
+    `python3.12  -m venv project_hia`
+    `source project_hia/bin/activate`
 
-source project_hia/bin/activate  # Activación del entorno
+3. Preparación e instalación de librerías.
 
-Preparación e instalación de librerías.
+    El archivo requirements.txt contiene  las librerías a utilizar en el desarrollo  del proyecto.
 
-El archivo requirements.txt contiene  las librerías a utilizar en el desarrollo  del proyecto.
+    La instalación de las librerías se realiza mediante el comando:
 
-La instalación de las librerías se realiza mediante el comando:
+    `pip install -r requirements.txt`
 
-pip install -r requirements.txt
+    ![Instalacion librerias](imagenes/pip-requirements.png)
 
-Obtención de dataset.
+4. Obtención de dataset.
 
-Subida de  dataset  en repositorio local:
+5. Subida de  dataset  en repositorio local:
 
-Para mantener la estrucutura del proyecto . los dataset utilizado  en el proyecto se almacenarán en la carpeta data.
+    Para mantener la estrucutura del proyecto . los dataset utilizado  en el proyecto se almacenarán en la carpeta data.
 
-### Fase2: Preparación de datos:
+    ![origen datos](imagenes/datos.png)
+
+### Preparación de datos:
 
 En esta fase el objetivo principal es depurar información no relevante del dataset original para poder crear 2 fuentes de datos de 10000 registros.
+Esta fase se realiza mediante la ejecución de scripts de python que utilizan las siguientes librerías:
 
-## Esta fase se realiza mediante la ejecución de scripts de python que utilizan las siguientes librerías:
+* Sqlite3: Librería para gestión de base de datos sqlite.
 
-Sqlite3: Librería para gestión de base de datos sqlite.
+* Pandas: Librería de manipulación de datos.
 
-Pandas: Librería de manipulación de datos.
+* Faker: Librería de creación de datos ficticios.
 
-Faker: Librería de creación de datos ficticios.
+* Random: Librería para generación de datos aleatorios.
 
-Random: Librería para generación de datos aleatorios.
+* Database: Librería interna para conexión a base de datos del proyecto.
 
-Database: Librería interna para conexión a base de datos del proyecto.
+El procedimiento en esta fase incluye:
 
-## El procedimiento en esta fase incluye:
+1. Creación de script database.py:
 
-## Creación de script database.py:
+    a.  Este script contiene la clase database que nos permitirá acceder a métodos de conexión y ejecución de sentencias SQL hacia una base de datos 
+        sqlite.
+    b.  Se crearon métodos para facilitar la interacción con la base de datos. Los métodos creados fueron:
+            * connect_db(self): Método que permite la conexión a la base de datos sqlite.
+            * create_table(self): Método encargado de la creación de tabla hrd que contiene información para poder estructurar el segundo dataset.
+            * insert_register(self): Método encargado en la inserción de nuevos datos a la tabla del nuevo dataset.
 
-Este script contiene la clase database que nos permitirá acceder a métodos de conexión y ejecución de sentencias SQL hacia una base de datos sqlite.
+2. Creación script init.py:
 
-## Se crearon métodos para facilitar la interacción con la base de datos. Los métodos creados fueron:
+    a.  Este script contiene la lógica principal para la depuración de atributos no utilizados y la generación de datos sintéticos para poder completar el dataset final. Para facilitar la generación de datos sintéticos se crearon las siguientes funciones:
+        * generate_EmpID: Función que nos permite generar ID únicos para la asignación de los nuevos empleados.
+        * assign_states: Función que nos permite asignar un estado geográfico a los empleados.
+        * assign_universities: Función que nos permite asignar una universidad a cada empleado según el estado geográfico.
+        * extend_with_random_samples:  Función que nos permite extender el dataset original hasta los 10000 registros con información asignada de manera aleatoria.
+        * extend_and_assign: Función principal que que inicia el proceso de expansión de dataframe y asignación de datos aleatorios.
 
-connect_db(self): Método que permite la conexión a la base de datos sqlite.
+    b. Una vez generado el dataset con los nuevos datos sintéticos, se procede a consumir los métodos de la clase database para la creación del segundo dataset con información parcial. El segundo dataset se almacenará en la carpeta base.
 
-create_table(self): Método encargado de la creación de tabla hrd que contiene información para poder estructurar el segundo dataset.
+    c. Como último paso se procede a eliminar las columnas que fueron replicada al segundo dataset.
 
-insert_register(self): Método encargado en la inserción de nuevos datos a la tabla del nuevo dataset.
+    ![origen datos](imagenes/columnas-data.png)
 
-## Creación script init.py:
+3. Ejecución de script init.py:
 
-## Este script contiene la lógica principal para la depuración de atributos no utilizados y la   generación de datos sintéticos para poder completar el dataset final. Para facilitar la generación de datos sintéticos se crearon las siguientes funciones:
+    a. Ejecutamos desde la terminal el script init.py con el comando:
 
-generate_EmpID: Función que nos permite generar ID únicos para la asignación de los nuevos empleados.
+    `python init.py`
 
-assign_states: Función que nos permite asignar un estado geográfico a los empleados.
+4. Validación de archivos generados:
 
-assign_universities: Función que nos permite asignar una universidad a cada empleado según el estado geográfico.
+    a. Una vez ejecutado el script init.py se debe de visualizar los archivos hdr.db y last_dataset dentro de su respectiva carpeta.
 
-extend_with_random_samples:  Función que nos permite extender el dataset original hasta los 10000 registros con información asignada de manera aleatoria.
+    b. El archivo last_dataset.csv va a contener los siguientes datos:
+        * EmpID
+        * PerfScoreID
+        * Salary
+        * PositionID
+        * Sex
+        * Absences
 
-extend_and_assign: Función principal que que inicia el proceso de expansión de dataframe y asignación de datos aleatorios.
-
-Una vez generado el dataset con los nuevos datos sintéticos, se procede a consumir los métodos de la clase database para la creación del segundo dataset con información parcial. El segundo dataset se almacenará en la carpeta base.
-
-Como último paso se procede a eliminar las columnas que fueron replicada al segundo dataset.
-
-## Ejecución de script init.py:
-
-## Ejecutamos desde la terminal el script init.py con el comando:
-
-python init.py
-
-## Validación de archivos generados:
-
-Una vez ejecutado el script init.py se debe de visualizar los archivos hdr.db y last_dataset dentro de su respectiva carpeta.
-
-## El archivo last_dataset.csv va a contener los siguientes datos:
-
-EmpID
-
-PerfScoreID
-
-Salary
-
-PositionID
-
-Sex
-
-Absences
-
-## El archivo hdr.db es una base de datos que contiene la tabla hrd con la siguiente estructura:
-
-EmpID
-
-University
-
-State
-
-GenderID
-
-MaritalStatusID
-
-# Visualizaciones
+    c. El archivo hdr.db es una base de datos que contiene la tabla hrd con la siguiente estructura:
+        * EmpID
+        * University
+        * State
+        * GenderID
+        * MaritalStatusID
 
 ## Fase3: Visualización de datos.
 
-## En esta fase se contempla los procedimientos para la generación de gráficos en jupyter-lab utilizando 3 librerías de visualización:
+En esta fase se contempla los procedimientos para la generación de gráficos en jupyter-lab utilizando 3 librerías de visualización:
 
-Matplotlib.
+* Matplotlib.
+* Bokeh.
+* Plotly
 
-Bokeh.
+El procedimiento en esta fase incluye:
 
-Plotly
+1. Lectura de datasets :
 
-## El procedimiento en esta fase incluye:
+    a. Para poder acceder a los dataset se utiliza la librería pandas y sqlite para poder realizar la lectura de datos.
 
-## Lectura de datasets :
+    ![conexion a fuente de datos](imagenes/conn-data.png)
 
-Para poder acceder a los dataset se utiliza la librería pandas y sqlite para poder realizar la lectura de datos.
+2. Combinación de datasets:
 
-## Combinación de datasets:
+    a. Se utiliza función merge de pandas donde nos permite combinar 2 dataframe siempre y cuando exista un campo en común.
 
-Se utiliza función merge de pandas donde nos permite combinar 2 dataframe siempre y cuando exista un campo en común.
+3. Agrupación de datos:
 
-## Agrupación de datos:
+    a. Para poder generar gráficos es requerido agrupar datos repetidos en categorías, para que de tal manera estas agrupaciones sean utilizadas por las librerías de visualización.
 
-Para poder generar gráficos es requerido agrupar datos repetidos en categorías, para que de tal manera estas agrupaciones sean utilizadas por las librerías de visualización.
+    ![agrupaciones de datos](imagenes/groupby.png)
 
-## Creación de gráficas:
+4. Creación de gráficas:
 
-Una vez agrupados los datos se procede a utilizar las librerías de visualización.
+    Una vez agrupados los datos se procede a utilizar las librerías de visualización.
 
-4.1 Visualizaciones
+# Visualizaciones
 
-Matplotlib
+## Matplotlib
 
-**Gráfico de barras: Ganancia salarial por género.**
+### Gráfico de barras: Ganancia salarial por género
 
-**El siguiente gráfico nos indica que la percepción salarial, donde se observa que el salario promedio no tiene una diferencia significativa entre hombres y mujeres.**
+El siguiente gráfico nos indica que la percepción salarial, donde se observa que el salario promedio no tiene una diferencia significativa entre hombres y mujeres.
 
-**Gráfico de barras: Salario promedio por cargo.**
+    ![salario vs genero](imagenes/salariovsgenero.png)
 
-**El siguiente gráfico nos indica que en promedio el salario por cargo es mayor para los cargos con ID: 28.**
+### Gráfico de barras: Salario promedio por cargo
 
-Bokeh
+El siguiente gráfico nos indica que en promedio el salario por cargo es mayor para los cargos con ID: 28.
 
-**Gráfico lineal: Salario promedio según ausencias.**
+    ![salario vs cargo](imagenes/salariovscargo.png)
 
-**El siguiente gráfico nos muestra la relación entre el salario promedio contra la cantidad de ausencias. Si hay fluctuaciones en el salario conforme incrementa la cantidad de faltas, pero no es un impacto mayor.**
+## Bokeh
 
-**Gráfico de barras: Ganancia salarial por desempeño.**
+### Gráfico lineal: Salario promedio según ausencias
 
-**El siguiente gráfico nos muestra el salario promedio según el identificador de rendimiento.**
+El siguiente gráfico nos muestra la relación entre el salario promedio contra la cantidad de ausencias. Si hay fluctuaciones en el salario conforme incrementa la cantidad de faltas, pero no es un impacto mayor.
 
-Plotly
+    ![salario vs ausencias](imagenes/salariovsausencias.png)
 
-**Gráfico tipo dona: Distribución de empleados por género.**
+### Gráfico de barras: Ganancia salarial por desempeño
 
-**El siguiente gráfico nos muestra que hay un equilibrio entre hombre y mujeres contratados en la empresa.**
+El siguiente gráfico nos muestra el salario promedio según el identificador de rendimiento.
 
-**Gráfico circular: Distribución de empleados por universidad.**
+    ![salario vs desempeño](imagenes/salariovsdesempeno.png)
 
-**El siguiente gráfico nos muestra la distribución por universidad, donde nos indica el porcentaje de empleados provenientes de una universidad.**
+## Plotly
+
+### Gráfico tipo dona: Distribución de empleados por género
+
+El siguiente gráfico nos muestra que hay un equilibrio entre hombre y mujeres contratados en la empresa.
+
+    ![distribucion de genero](imagenes/genero.png)
+
+### Gráfico circular: Distribución de empleados por universidad
+
+El siguiente gráfico nos muestra la distribución por universidad, donde nos indica el porcentaje de empleados provenientes de una universidad.
+
+    ![distribucion de universidad](imagenes/universidad.png)
 
 # Conclusiones
-
-Conclusiones
 
 En conclusión, se logró desarrollar el aplicativo para visualizar datos provenientes de archivos CSV y SQL, siendo Python el lenguaje de programación. Se realizaron operaciones de carga, transformación y representación con gráficos con estilos fáciles de entender e interpretar.
 
@@ -388,8 +348,6 @@ Todas las librerías utilizadas, junto con el entorno de JupyterLab, permitió u
 El proyecto demostró el potencial de Python y su ecosistema de librerías para todo lo relacionado a ciencia de datos, y es una base para implementaciones mas complejas con inteligencia artificial y automatización.
 
 # Bibliografia
-
-Bibliografía
 
 Project Jupyter. (n.d.). JupyterLab documentation. Read the Docs. https://jupyterlab.readthedocs.io/en/latest/
 
