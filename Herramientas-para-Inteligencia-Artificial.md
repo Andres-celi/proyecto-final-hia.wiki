@@ -265,7 +265,7 @@ El procedimiento en esta fase incluye:
     * GenderID
     * MaritalStatusID
 
-## Fase3: Visualización de datos.
+## Visualización de datos.
 
 En esta fase se contempla los procedimientos para la generación de gráficos en jupyter-lab utilizando 3 librerías de visualización:
 
