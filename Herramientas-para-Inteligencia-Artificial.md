@@ -1,14 +1,13 @@
-# Proyecto: Herramientas para Visualización y Análisis de Datos
-
+# HIA - Proyecto Final
 Este proyecto documenta el desarrollo de una aplicación en Python para la visualización y análisis de datos provenientes de fuentes SQL y CSV.
 
-- [Introduccion](Introduccion)
-- [Marco Teórico](Marco-Teorico)
-- [Descripción del Dataset](Descripcion-Dataset)
-- [Procedimiento](Procedimiento)
-- [Visualizaciones](Visualizaciones)
-- [Conclusiones](Conclusiones)
-- [Bibliografía](Bibliografia)
+- [Introducción](#introducción)
+- [Marco Teórico](#marco-teórico)
+- [Descripción del Dataset](#descripción-del-dataset)
+- [Procedimiento](#procedimiento)
+- [Visualizaciones](#visualizaciones)
+- [Conclusiones](#conclusiones)
+- [Bibliografía](#bibliografía)
 
 # Introducción
 
