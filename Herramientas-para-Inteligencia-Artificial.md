@@ -218,19 +218,19 @@ El procedimiento en esta fase incluye:
         sqlite.
     b.  Se crearon métodos para facilitar la interacción con la base de datos. Los métodos creados fueron:
 
-            * connect_db(self): Método que permite la conexión a la base de datos sqlite.
-            * create_table(self): Método encargado de la creación de tabla hrd que contiene información para poder estructurar el segundo dataset.
-            * insert_register(self): Método encargado en la inserción de nuevos datos a la tabla del nuevo dataset.
+    * connect_db(self): Método que permite la conexión a la base de datos sqlite.
+    * create_table(self): Método encargado de la creación de tabla hrd que contiene información para poder estructurar el segundo dataset.
+    * insert_register(self): Método encargado en la inserción de nuevos datos a la tabla del nuevo dataset.
 
 2. Creación script init.py:
 
     a.  Este script contiene la lógica principal para la depuración de atributos no utilizados y la generación de datos sintéticos para poder completar el dataset final. Para facilitar la generación de datos sintéticos se crearon las siguientes funciones:
 
-        * generate_EmpID: Función que nos permite generar ID únicos para la asignación de los nuevos empleados.
-        * assign_states: Función que nos permite asignar un estado geográfico a los empleados.
-        * assign_universities: Función que nos permite asignar una universidad a cada empleado según el estado geográfico.
-        * extend_with_random_samples:  Función que nos permite extender el dataset original hasta los 10000 registros con información asignada de manera aleatoria.
-        * extend_and_assign: Función principal que que inicia el proceso de expansión de dataframe y asignación de datos aleatorios.
+    * generate_EmpID: Función que nos permite generar ID únicos para la asignación de los nuevos empleados.
+    * assign_states: Función que nos permite asignar un estado geográfico a los empleados.
+    * assign_universities: Función que nos permite asignar una universidad a cada empleado según el estado geográfico.
+    * extend_with_random_samples:  Función que nos permite extender el dataset original hasta los 10000 registros con información asignada de manera aleatoria.
+    * extend_and_assign: Función principal que que inicia el proceso de expansión de dataframe y asignación de datos aleatorios.
 
     b. Una vez generado el dataset con los nuevos datos sintéticos, se procede a consumir los métodos de la clase database para la creación del segundo dataset con información parcial. El segundo dataset se almacenará en la carpeta base.
 
@@ -250,20 +250,20 @@ El procedimiento en esta fase incluye:
 
     b. El archivo last_dataset.csv va a contener los siguientes datos:
 
-        * EmpID
-        * PerfScoreID
-        * Salary
-        * PositionID
-        * Sex
-        * Absences
+    * EmpID
+    * PerfScoreID
+    * Salary
+    * PositionID
+    * Sex
+    * Absences
 
     c. El archivo hdr.db es una base de datos que contiene la tabla hrd con la siguiente estructura:
 
-        * EmpID
-        * University
-        * State
-        * GenderID
-        * MaritalStatusID
+    * EmpID
+    * University
+    * State
+    * GenderID
+    * MaritalStatusID
 
 ## Fase3: Visualización de datos.
 
