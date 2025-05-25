@@ -207,7 +207,7 @@ Antes de comenzar con el desarrollo del proyecto es recomendable trabajar en un 
 
  El proyecto se encuentra estructurado de la siguiente manera:
 
-![Estructura proyecto](imagenes/estructura-proyecto.png)
+![Estructura proyecto](imagenes/columnas-data.png)
 
 2. Creación de entorno virtual.
 
