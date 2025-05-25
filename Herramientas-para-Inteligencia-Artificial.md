@@ -29,11 +29,11 @@ La aplicación permite importar información de distintos orígenes, transformar
 
 Para mantener un mejor control de las librerías y plataformas que se incluyen en un proyecto es común utilizar un ambiente virtual. En Python, esto es posible mediante el módulo venv, y fue justamente lo que se utilizó para instalar todas las librerías detalladas a continuación.
 
-##JupyterLab
+## JupyterLab
 
 Es una plataforma de desarrollo basada en la web que permite trabajar con Jupyter Notebooks. JupyterLab también es compatible con más de 40 lenguajes de programación, archivos de datos y terminales de sistema. Es particularmente utilizado en análisis de datos, computación científica y enseñanza.
 
-###Características:
+### Características:
 
 Soporte a más de 40 lenguajes de programación.
 
@@ -45,7 +45,7 @@ Ideal para pruebas, prototipado rápido y documentación de código.
 
 (Project Jupyter, s.f.)
 
-##Pandas
+## Pandas
 
 Es una librería de código abierto pensada para facilitar el análisis y manipulación de estructuras de datos en Python. Su principal estructura es el DataFrame, que permite organizar los datos en formato tabular y operar sobre ellos. Pandas puede leer datos desde múltiples fuentes como archivos CSV, Excel, HTML, JSON, bases de datos, entre otros.
 
@@ -67,11 +67,11 @@ Su amplia funcionalidad puede representar una curva de aprendizaje considerable.
 
 (The Pandas Development Team, 2024)
 
-NumPy
+## NumPy
 
 NumPy es una librería para operaciones numéricas en Python, especialmente en el ámbito científico. Permite trabajar con arreglos multidimensionales de manera eficiente y ofrece funciones para operaciones matemáticas, lógicas, estadísticas, transformaciones y más.
 
-## Ventajas:
+### Ventajas:
 
 Gran velocidad de procesamiento gracias a su implementación en C.
 
@@ -79,7 +79,7 @@ Eficiencia en el uso de memoria al trabajar con arreglos homogéneos.
 
 Amplio conjunto de funciones matemáticas.
 
-## Limitaciones:
+### Limitaciones:
 
 Curva de aprendizaje más elevada que otras librerías básicas.
 
@@ -87,11 +87,11 @@ No cuenta con soporte nativo para procesamiento con GPU.
 
 (NumPy Developers, 2025)
 
-Matplotlib
+## Matplotlib
 
 Matplotlib es una de las librerías más populares para la generación de gráficos en Python. Permite crear visualizaciones estáticas, animadas o interactivas, y es ampliamente utilizada en publicaciones científicas por la calidad de sus resultados.
 
-## Ventajas:
+### Ventajas:
 
 Amplia flexibilidad y personalización de gráficos.
 
@@ -99,7 +99,7 @@ Amplia comunidad y documentación.
 
 Compatible con la mayoría de las librerías del ecosistema Python.
 
-## Limitaciones:
+### Limitaciones:
 
 Puede presentar una curva de aprendizaje empinada para usuarios nuevos.
 
@@ -109,11 +109,11 @@ Menor rendimiento frente a herramientas más modernas.
 
 (Niklas, 2024)
 
-Bokeh
+## Bokeh
 
 Bokeh es una librería especializada en la creación de visualizaciones interactivas en la web. Está pensada para facilitar el desarrollo de dashboards dinámicos sin necesidad de conocimientos de JavaScript.
 
-## Ventajas:
+### Ventajas:
 
 **Gráficos interactivos que pueden desplegarse en navegadores.**
 
@@ -121,7 +121,7 @@ Alta personalización.
 
 Generación de dashboards en tiempo real con bokeh-server.
 
-## Limitaciones:
+### Limitaciones:
 
 Curva de aprendizaje pronunciada, especialmente con su API de bajo nivel.
 
@@ -131,11 +131,11 @@ Algunas funcionalidades interactivas pueden ser limitadas.
 
 (Ray,2019)
 
-Plotly
+## Plotly
 
 Es una librería de código abierto pensada en la generación de gráficas estéticas e interactivas. Su propuesta de valor es poder generar gráficas complejas de manera rápida con su API Express de alto nivel. Además, permite el alojamiento de proyectos de machine learning en su framework ‘Plotly Dash’, así como generar código HTML para embeber las visualizaciones generadas en páginas web.
 
-## Ventajas:
+### Ventajas:
 
 **Gráficos interactivos con poco código.**
 
@@ -143,7 +143,7 @@ Integración rápida con HTML.
 
 Compatible con Jupyter Notebooks.
 
-## Limitaciones:
+### Limitaciones:
 
 Consume más recursos que otras librerías.
 
@@ -153,11 +153,11 @@ Algunas funcionalidades empresariales no son gratis.
 
 (Mwiti, 2025)
 
-SQLite3
+## SQLite3
 
 Es un motor de bases de datos ligero, es de código abierto y no requiere de un servidor para correr. Contrario a los sistemas tradicionales de SQL, SQLite funciona directamente dentro de las aplicaciones sin instalaciones ni configuraciones adicionales. Toda la información generada se almacena en un solo archivo lo que facilita distribuirla. Como las librerías SQL tradicionales se maneja por medio de lenguaje SQL. Es una solución muy popular especialmente para proyectos de pequeña y mediana escala.
 
-## Ventajas:
+### Ventajas:
 
 No requiere servidores ni configuraciones externas.
 
@@ -165,7 +165,7 @@ Rápida y eficiente.
 
 Ideal para prototipado rápido, pero respetando el estándar SQL para escalar posteriormente.
 
-## Limitaciones:
+### Limitaciones:
 
 No es recomendable para proyectos con alta concurrencia o elevados volúmenes de datos.
 
@@ -175,9 +175,7 @@ Carece de funcionalidades avanzadas.
 
 # Descripcion Dataset
 
-Descripción del dataset
-
-## Para el desarrollo del proyecto se utilizó como base un dataset público proporcionado por la comunidad de Kaggle, donde contiene información ficticia de recursos humanos de una empresa. El dataset original posee 311 registros únicos con 36 atributos donde los campos relevantes para el análisis inicial fueron los siguientes:
+Para el desarrollo del proyecto se utilizó como base un dataset público proporcionado por la comunidad de Kaggle, donde contiene información ficticia de recursos humanos de una empresa. El dataset original posee 311 registros únicos con 36 atributos donde los campos relevantes para el análisis inicial fueron los siguientes:
 
 EmpID: Identificador único del empleado.
 
@@ -193,27 +191,27 @@ Absences: Total de ausencias que ha tenido el empleado.
 
 # Procedimiento
 
-Procedimiento
+El desarrollo del proyecto se basa en tres fases:
 
-## El desarrollo del proyecto se basa en tres fases:
+* Fase 1: Configuración de entorno.
 
-## Fase 1: Configuración de entorno.
+* Fase 2: Preparación de datos
 
-## Fase 2: Preparación de datos
+* Fase 3: Creación de notebook.
 
-## Fase 3: Creación de notebook.
+### Fase1: Configuración de entorno.
 
-## Fase1: Configuración de entorno.
+Antes de comenzar con el desarrollo del proyecto es recomendable trabajar en un entorno limpio, donde no haya conflictos de librerías. El procedimiento realizado en esta fase incluye:
 
-## Antes de comenzar con el desarrollo del proyecto es recomendable trabajar en un entorno limpio, donde no haya conflictos de librerías. El procedimiento realizado en esta fase incluye:
+1. Creación de estructura del proyecto.
 
-Creación de estructura del proyecto.
+ El proyecto se encuentra estructurado de la siguiente manera:
 
-## El proyecto se encuentra estructurado de la siguiente manera:
+![Estructura proyecto](imagenes/estructura-proyecto.png)
 
-Creación de entorno virtual.
+2. Creación de entorno virtual.
 
-## En la consola de la terminal ejecutamos los siguientes comandos para la creación y activación del entorno virtual:
+En la consola de la terminal ejecutamos los siguientes comandos para la creación y activación del entorno virtual:
 
 python3.12  -m venv project_hia  # Creación de entorno project_hia
 
@@ -223,17 +221,17 @@ Preparación e instalación de librerías.
 
 El archivo requirements.txt contiene  las librerías a utilizar en el desarrollo  del proyecto.
 
-## La instalación de las librerías se realiza mediante el comando:
+La instalación de las librerías se realiza mediante el comando:
 
 pip install -r requirements.txt
 
 Obtención de dataset.
 
-## Subida de  dataset  en repositorio local:
+Subida de  dataset  en repositorio local:
 
 Para mantener la estrucutura del proyecto . los dataset utilizado  en el proyecto se almacenarán en la carpeta data.
 
-## Fase2: Preparación de datos:
+### Fase2: Preparación de datos:
 
 En esta fase el objetivo principal es depurar información no relevante del dataset original para poder crear 2 fuentes de datos de 10000 registros.
 
