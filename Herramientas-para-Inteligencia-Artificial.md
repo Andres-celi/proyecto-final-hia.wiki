@@ -205,13 +205,9 @@ En esta fase el objetivo principal es depurar información no relevante del data
 Esta fase se realiza mediante la ejecución de scripts de python que utilizan las siguientes librerías:
 
 * Sqlite3: Librería para gestión de base de datos sqlite.
-
 * Pandas: Librería de manipulación de datos.
-
 * Faker: Librería de creación de datos ficticios.
-
 * Random: Librería para generación de datos aleatorios.
-
 * Database: Librería interna para conexión a base de datos del proyecto.
 
 El procedimiento en esta fase incluye:
@@ -221,6 +217,7 @@ El procedimiento en esta fase incluye:
     a.  Este script contiene la clase database que nos permitirá acceder a métodos de conexión y ejecución de sentencias SQL hacia una base de datos 
         sqlite.
     b.  Se crearon métodos para facilitar la interacción con la base de datos. Los métodos creados fueron:
+
             * connect_db(self): Método que permite la conexión a la base de datos sqlite.
             * create_table(self): Método encargado de la creación de tabla hrd que contiene información para poder estructurar el segundo dataset.
             * insert_register(self): Método encargado en la inserción de nuevos datos a la tabla del nuevo dataset.
@@ -228,6 +225,7 @@ El procedimiento en esta fase incluye:
 2. Creación script init.py:
 
     a.  Este script contiene la lógica principal para la depuración de atributos no utilizados y la generación de datos sintéticos para poder completar el dataset final. Para facilitar la generación de datos sintéticos se crearon las siguientes funciones:
+
         * generate_EmpID: Función que nos permite generar ID únicos para la asignación de los nuevos empleados.
         * assign_states: Función que nos permite asignar un estado geográfico a los empleados.
         * assign_universities: Función que nos permite asignar una universidad a cada empleado según el estado geográfico.
@@ -251,6 +249,7 @@ El procedimiento en esta fase incluye:
     a. Una vez ejecutado el script init.py se debe de visualizar los archivos hdr.db y last_dataset dentro de su respectiva carpeta.
 
     b. El archivo last_dataset.csv va a contener los siguientes datos:
+
         * EmpID
         * PerfScoreID
         * Salary
@@ -259,6 +258,7 @@ El procedimiento en esta fase incluye:
         * Absences
 
     c. El archivo hdr.db es una base de datos que contiene la tabla hrd con la siguiente estructura:
+
         * EmpID
         * University
         * State
