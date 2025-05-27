@@ -179,6 +179,7 @@ Antes de comenzar con el desarrollo del proyecto es recomendable trabajar en un 
     En la consola de la terminal ejecutamos los siguientes comandos para la creación y activación del entorno virtual:
 
     `python3.12  -m venv project_hia`
+
     `source project_hia/bin/activate`
 
 3. Preparación e instalación de librerías.
